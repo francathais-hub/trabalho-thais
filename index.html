@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Esportivo - Mente Atleta</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #0d0b1e; /* Tom roxo bem escuro */
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      background-color: #181438;
+      color: #ffffff;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 20px auto;
+      padding: 24px;
+      border: 4px solid #a855f7; /* Roxo neon */
+      border-radius: 8px;
+    }
+
+    header img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      border: 2px solid #00f2fe; /* Ciano brilhante */
+    }
+
+    header h1 {
+      margin-bottom: 8px;
+      color: #a855f7;
+    }
+
+    header p {
+      color: #d8b4fe;
+    }
+
+    main {
+      background-color: #130f2c;
+      color: #e0e6ed;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: left;
+    }
+
+    article {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .artigo-header {
+      text-align: center;
+    }
+
+    .artigo-header h2 {
+      color: #ffffff;
+    }
+
+    .artigo-autor {
+      font-weight: bold;
+      color: #00f2fe;
+      font-style: italic;
+      margin-top: 4px;
+    }
+
+    .imagem-materia {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin: 8px 0;
+      border: 1px solid #2a1f4e;
+    }
+
+    .info-esporte {
+      display: flex;
+      justify-content: space-around;
+      background-color: #181438;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      color: #00f2fe;
+      text-align: center;
+    }
+
+    .secao-esporte {
+      background-color: #1c173b;
+      padding: 16px;
+      border-radius: 8px;
+      border-left: 4px solid #00f2fe; /* Detalhe em ciano */
+    }
+
+    .secao-esporte h3 {
+      border-bottom: 2px solid #a855f7;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      line-height: 1.6;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+
+    button {
+      background-color: #a855f7;
+      color: #ffffff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: transform 0.1s ease, background-color 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #9333ea;
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img 
+      src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=300&q=80" 
+      alt="Ícone de meditação e foco mental"
+    >
+    <div>
+      <h1>Mente Atleta</h1>
+      <p>Psicologia esportiva, foco inabalável e alta performance</p>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <div class="artigo-header">
+        <h2>Como Desenvolver uma Mente Blindada para os Treinos</h2>
+        <p class="artigo-autor">Por: Nauana</p>
+      </div>
+
+      <img 
+        class="imagem-materia" 
+        src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80" 
+        alt="Atleta concentrado antes de um treino intenso"
+      >
+
+      <div class="info-esporte">
+        <span>🧠 Foco: Psicologia Esportiva</span>
+        <span>⏱️ Prática: Diária</span>
+        <span>⚡ Nível: Todos os níveis</span>
+      </div>
+
+      <div class="secao-esporte">
+        <span></span><h3>Técnicas de Fortalecimento Mental</h3>
+        <ul>
+          <li><strong>Visualização Positiva:</strong> Imagine todo o percurso ou treino antes de executá-lo.</li>
+          <li><strong>Diálogo Interno Construtivo:</strong> Substitua pensamentos de cansaço por afirmações de força.</li>
+          <li><strong>Respiração Guiada:</strong> Use a respiração para controlar a ansiedade pré-treino.</li>
+          <li><strong>Ancoragem de Foco:</strong> Crie um ritual simples para entrar no estado de concentração total.</li>
+        </ul>
+      </div>
+
+      <div class="secao-esporte">
+        <h3>Passo a Passo: Rotina de Foco Pré-Treino</h3>
+        <ol>
+          <li>Reserve 5 minutos em silêncio antes de começar o aquecimento físico.</li>
+          <li>Feche os olhos e alinhe sua respiração (4 segundos puxando o ar, 4 segurando, 4 soltando).</li>
+          <li>Defina o objetivo principal do dia (ex: manter o ritmo sem desistir nas subidas).</li>
+          <li>Elimine distrações externas (coloque o celular no modo foco/não perturbe).</li>
+          <li>Mentalize a sensação de dever cumprido ao finalizar o treino.</li>
+        </ol>
+      </div>
+
+      <div class="btn-container">
+        <button id="btn-reacao">
+          🧠 Fortalecer Mente <span id="contador">0</span>
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    const botao = document.getElementById("btn-reacao");
+    const contador = document.getElementById("contador");
+
+    botao.addEventListener("click", function() {
+      let valorAtual = Number(contador.textContent);
+      contador.textContent = valorAtual + 1;
+      console.log("Curtida registrada! Total:", valorAtual + 1);
+    });
+  </script>
+
+</body>
+</html>
